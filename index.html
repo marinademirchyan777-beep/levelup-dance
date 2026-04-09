@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/css/bootstrap.min.css">
+
+  <title>Level Up Dance Studio</title>
+</head>
+
+<body>
+
+  <div class="main">
+    <div class="p1">
+
+        <div class="top-bar">
+            <div class="title-center">
+              <h1 class="text" id="title">Level Up Dance Studio</h1>
+            </div>
+          
+            <select onchange="setLanguage(this.value)" class="lang-select">
+              <option value="en">EN</option>
+              <option value="hy">Հայ</option>
+              <option value="ru">RU</option>
+            </select>
+          </div>
+
+      <!-- 🎞️ CAROUSEL -->
+      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+        
+        <ol class="carousel-indicators">
+          <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+          <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+          <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+        </ol>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img class="d-block w-100" src="photos/img1.png" alt="First slide">
+          </div>
+
+          <div class="carousel-item">
+            <img class="d-block w-100" src="photos/firstt.png" alt="Second slide">
+          </div>
+
+          <div class="carousel-item">
+            <img class="d-block w-100" src="photos/img2.png" alt="Third slide">
+          </div>
+        </div>
+
+        <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </a>
+
+        <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </a>
+      </div>
+
+      <!-- 📞 CONTACT SECTION -->
+      <div class="contact-section text-center mt-5">
+        <h2 id="contactTitle">Contact Us</h2>
+        <p class="lead">Level Up Dance Studio</p>
+
+        <div class="row mt-4">
+          
+          <div class="col-md-4">
+            <h5 id="addressText">📍 Address</h5>
+            <p>Hrachya Kochar 25<br>Yerevan, Armenia</p>
+          </div>
+
+          <div class="col-md-4">
+            <h5 id="phoneText">📞 Phone</h5>
+            <p>+374 98 234367</p>
+          </div>
+
+          <div class="col-md-4">
+            <h5 id="emailText">📧 Email</h5>
+            <p>info@dance.com</p>
+          </div>
+
+        </div>
+
+        <!-- 🌐 SOCIAL ICONS -->
+        <div class="social-icons mt-4">
+          <a href="https://www.instagram.com/levelup_dancestudio_/" target="_blank">
+            <i class="fab fa-instagram"></i>
+          </a>
+
+          <a href="https://www.facebook.com/leveup.dancestudio/" target="_blank">
+            <i class="fab fa-facebook"></i>
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 🌍 LANGUAGE SCRIPT -->
+  <script>
+    function setLanguage(lang) {
+
+      if (lang === "en") {
+        document.getElementById("title").innerText = "Level Up Dance Studio";
+        document.getElementById("contactTitle").innerText = "Contact Us";
+        document.getElementById("addressText").innerText = "📍 Address";
+        document.getElementById("phoneText").innerText = "📞 Phone";
+        document.getElementById("emailText").innerText = "📧 Email";
+      }
+
+      if (lang === "hy") {
+        document.getElementById("title").innerText = "Level Up Պարային Ստուդիա";
+        document.getElementById("contactTitle").innerText = "Կապ մեզ հետ";
+        document.getElementById("addressText").innerText = "📍 Հասցե";
+        document.getElementById("phoneText").innerText = "📞 Հեռախոս";
+        document.getElementById("emailText").innerText = "📧 Էլ. փոստ";
+      }
+
+      if (lang === "ru") {
+        document.getElementById("title").innerText = "Танцевальная студия Level Up";
+        document.getElementById("contactTitle").innerText = "Связаться с нами";
+        document.getElementById("addressText").innerText = "📍 Адрес";
+        document.getElementById("phoneText").innerText = "📞 Телефон";
+        document.getElementById("emailText").innerText = "📧 Почта";
+      }
+    }
+  </script>
+
+  <!-- JS -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
